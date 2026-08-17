@@ -16,7 +16,6 @@ public class PracticeSession1 {
         System.out.println(actor);
         System.out.println(Rating);
     }
-
 }
 
 
