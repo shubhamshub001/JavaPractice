@@ -1,3 +1,5 @@
+package Loops2;
+
 public class NumbersWillDependsOnTheRows {
 
     public static void main(String[] args) {

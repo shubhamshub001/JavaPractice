@@ -1,3 +1,5 @@
+package Loops2;
+
 public class FirstHalfPyramidNumbered {
     public static void main(String[] args) {
         int number = 1;

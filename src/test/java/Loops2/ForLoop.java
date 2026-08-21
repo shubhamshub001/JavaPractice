@@ -1,3 +1,5 @@
+package Loops2;
+
 public class ForLoop {
     public static void main(String[] args) {
 //printing 1 to 10 numbers

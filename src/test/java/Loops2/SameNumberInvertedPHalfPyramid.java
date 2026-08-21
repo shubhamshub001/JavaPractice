@@ -1,3 +1,5 @@
+package Loops2;
+
 public class SameNumberInvertedPHalfPyramid {
     public static void main(String[] args) {
         for(int row=5; row>=1; row--){
